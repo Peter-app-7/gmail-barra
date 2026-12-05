@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gmail Barra · leitor do Gmail para a barra de menus do Mac</title>
+<meta name="description" content="Pequena app de barra de menus para macOS que mostra os emails da caixa de entrada do Gmail, só para leitura.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1417'/%3E%3Cpath d='M7 10h18v12H7z' fill='none' stroke='%23dfe7e4' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M7 10l9 7 9-7' fill='none' stroke='%23dfe7e4' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --fundo: #0c1417;
+    --cartao: rgba(214,226,222,0.05);
+    --texto: rgba(232,238,236,0.94);
+    --secundario: rgba(214,226,222,0.66);
+    --destaque: #dfe7e4;
+    --separador: rgba(214,226,222,0.14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 72px 24px 48px; }
+  .marca { font-size: 12px; letter-spacing: .14em; color: var(--secundario); text-transform: uppercase; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 10px 0 14px; font-weight: 650; }
+  h2 { font-size: 18px; margin: 40px 0 10px; font-weight: 600; }
+  p, li { color: var(--secundario); }
+  strong { color: var(--texto); font-weight: 600; }
+  .lead { font-size: 18px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; color: var(--texto); background: var(--cartao); padding: 1px 6px; border-radius: 5px; }
+  a { color: var(--destaque); text-underline-offset: 3px; }
+  .cartao { background: var(--cartao); border: 1px solid var(--separador); border-radius: 14px; padding: 18px 22px; margin-top: 28px; }
+  .cartao p { margin: 6px 0; }
+  footer { border-top: 1px solid var(--separador); margin-top: 56px; padding-top: 20px; font-size: 13px; color: var(--secundario); }
+  footer a { margin-right: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="marca">Gmail Barra</div>
+  <h1>O Gmail na barra de menus do Mac, só para ler.</h1>
+  <p class="lead">A Gmail Barra é uma pequena app pessoal para macOS. Mostra na barra de menus quantas conversas
+  estão por ler e, com um clique, uma lista dos emails mais recentes da caixa de entrada.</p>
+
+  <h2>O que faz</h2>
+  <ul>
+    <li>Mostra um ícone na barra de menus com o número de conversas por ler.</li>
+    <li>Abre uma lista com remetente, assunto, um pequeno excerto e a hora de cada email.</li>
+    <li>Ao clicar num email, abre-o no Gmail, no browser.</li>
+    <li>Atualiza a cada 5 minutos e arranca com o Mac.</li>
+  </ul>
+
+  <h2>O que não faz</h2>
+  <p>A app pede à Google <strong>apenas acesso de leitura</strong> (<code>gmail.readonly</code>). Não pode
+  enviar, apagar, arquivar, mover nem marcar emails como lidos.</p>
+
+  <div class="cartao">
+    <p><strong>Os dados ficam no Mac.</strong> A app corre só no computador de quem a instalou e fala apenas com
+    os servidores da Google. Não há servidor próprio, contas, publicidade nem estatísticas de utilização.</p>
+    <p>As credenciais ficam guardadas no Porta-chaves do macOS.</p>
+  </div>
+
+  <h2>Retirar o acesso</h2>
+  <p>A qualquer momento, em <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>,
+  escolhendo <strong>Gmail Barra</strong>, ou dentro da app, em <strong>Terminar sessão e retirar acesso</strong>.</p>
+
+  <footer>
+    <a href="privacidade.html">Política de privacidade</a>
+    <a href="https://github.com/peter-app-7/gmail-barra/issues">Contacto</a>
+    <p>A Gmail Barra é um projeto pessoal independente, sem afiliação com a Google. Gmail é uma marca da Google LLC.</p>
+  </footer>
+</main>
+</body>
+</html>

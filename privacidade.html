@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade · Gmail Barra</title>
+<meta name="description" content="Política de privacidade da Gmail Barra: que dados lê, onde ficam e como retirar o acesso.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1417'/%3E%3Cpath d='M7 10h18v12H7z' fill='none' stroke='%23dfe7e4' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M7 10l9 7 9-7' fill='none' stroke='%23dfe7e4' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --fundo: #0c1417;
+    --cartao: rgba(214,226,222,0.05);
+    --texto: rgba(232,238,236,0.94);
+    --secundario: rgba(214,226,222,0.66);
+    --destaque: #dfe7e4;
+    --separador: rgba(214,226,222,0.14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 72px 24px 48px; }
+  .marca { font-size: 12px; letter-spacing: .14em; color: var(--secundario); text-transform: uppercase; }
+  .marca a { color: inherit; text-decoration: none; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 10px 0 6px; font-weight: 650; }
+  h2 { font-size: 18px; margin: 36px 0 8px; font-weight: 600; }
+  p, li { color: var(--secundario); }
+  strong { color: var(--texto); font-weight: 600; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; color: var(--texto); background: var(--cartao); padding: 1px 6px; border-radius: 5px; }
+  a { color: var(--destaque); text-underline-offset: 3px; }
+  .data { font-size: 14px; }
+  .cartao { background: var(--cartao); border: 1px solid var(--separador); border-radius: 14px; padding: 16px 22px; margin-top: 24px; }
+  .cartao p { margin: 6px 0; }
+  footer { border-top: 1px solid var(--separador); margin-top: 56px; padding-top: 20px; font-size: 13px; color: var(--secundario); }
+  footer a { margin-right: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="marca"><a href="./">Gmail Barra</a></div>
+  <h1>Política de privacidade</h1>
+  <p class="data">Última atualização: 5 de dezembro de 2026</p>
+
+  <div class="cartao">
+    <p><strong>Em resumo:</strong> a Gmail Barra só lê emails, corre só no Mac de quem a instalou, guarda as
+    credenciais no Porta-chaves do macOS e não envia dados para nenhum servidor além dos da Google.</p>
+  </div>
+
+  <h2>1. O que é a Gmail Barra</h2>
+  <p>A Gmail Barra é uma app pessoal para macOS que mostra, na barra de menus, o número de conversas por ler e
+  uma lista dos emails mais recentes da caixa de entrada do Gmail. É um projeto independente, sem afiliação
+  com a Google.</p>
+
+  <h2>2. Acesso pedido à Google</h2>
+  <p>A app pede uma única permissão: <code>https://www.googleapis.com/auth/gmail.readonly</code>, que dá
+  <strong>apenas leitura</strong>. Com ela, a app não pode enviar, apagar, arquivar, mover nem marcar emails
+  como lidos, nem alterar etiquetas ou definições da conta. Todos os pedidos que a app faz ao Gmail são de
+  leitura.</p>
+
+  <h2>3. Que dados são lidos</h2>
+  <ul>
+    <li>O <strong>número de conversas por ler</strong> na caixa de entrada.</li>
+    <li>Dos emails mais recentes da caixa de entrada (até 20): <strong>remetente, assunto, um pequeno excerto,
+    data e hora</strong>, e se está lido ou por ler.</li>
+    <li>O <strong>endereço da conta</strong>, só para o mostrar na lista e abrir o email na conta certa do Gmail.</li>
+  </ul>
+  <p>A app não descarrega o corpo completo dos emails nem os anexos.</p>
+
+  <h2>4. Onde ficam os dados</h2>
+  <ul>
+    <li>A app <strong>corre só no Mac</strong> de quem a instalou. Não existe nenhum servidor da Gmail Barra.</li>
+    <li>Os emails mostrados ficam <strong>apenas em memória</strong>, enquanto a app está aberta. Não são
+    gravados em disco.</li>
+    <li>A identificação da app na Google e a autorização de leitura dada pela conta ficam guardadas no
+    <strong>Porta-chaves do macOS</strong> (Keychain), protegidas pelo sistema. O acesso temporário, que expira
+    ao fim de cerca de uma hora, existe só em memória.</li>
+  </ul>
+
+  <h2>5. Com quem os dados são partilhados</h2>
+  <p><strong>Com ninguém.</strong> A app só comunica com os servidores da Google (para autorizar o acesso e
+  para ler o Gmail). Não envia dados para nenhum outro servidor. Não tem publicidade, estatísticas de
+  utilização, rastreadores nem serviços de terceiros. Os dados não são vendidos, nem usados para publicidade,
+  nem para treinar modelos de inteligência artificial.</p>
+  <p>Durante a autorização, a app abre por instantes um pequeno servidor local, acessível só no próprio Mac
+  (<code>127.0.0.1</code>), para receber a resposta da Google. Fecha-o logo a seguir.</p>
+
+  <h2>6. Utilização limitada</h2>
+  <p>A utilização e a transferência para qualquer outra app de informações recebidas das APIs da Google
+  respeitam a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do
+  Utilizador dos Serviços de API da Google</a>, incluindo os requisitos de Utilização Limitada
+  (<em>Limited Use</em>).</p>
+
+  <h2>7. Como retirar o acesso e apagar os dados</h2>
+  <ul>
+    <li><strong>Na conta Google:</strong> em
+    <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>, escolher
+    <strong>Gmail Barra</strong> e eliminar a ligação. A app deixa logo de conseguir ler o Gmail.</li>
+    <li><strong>Na app:</strong> no menu <strong>…</strong>, escolher <strong>Terminar sessão e retirar
+    acesso</strong>. A autorização é revogada na Google e apagada do Porta-chaves.</li>
+    <li><strong>Desinstalar:</strong> o script de desinstalação retira o acesso na Google, apaga as credenciais do
+    Porta-chaves e remove a app. Como os emails só existem em memória, não fica nada para apagar.</li>
+  </ul>
+
+  <h2>8. Alterações</h2>
+  <p>Se esta política mudar, a nova versão é publicada nesta página, com a data de atualização.</p>
+
+  <h2>9. Contacto</h2>
+  <p>Para questões sobre esta política, abra um pedido em
+  <a href="https://github.com/peter-app-7/gmail-barra/issues">github.com/peter-app-7/gmail-barra/issues</a>.</p>
+
+  <footer>
+    <a href="./">Página inicial</a>
+    <a href="https://myaccount.google.com/connections">Retirar o acesso</a>
+    <p>Gmail é uma marca da Google LLC.</p>
+  </footer>
+</main>
+</body>
+</html>
